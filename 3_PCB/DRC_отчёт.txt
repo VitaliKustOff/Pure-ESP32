@@ -1,0 +1,171 @@
+** Drc report for pure_pcb.kicad_pcb **
+** Created on 2026-12-22 12:05:33 **
+
+** Found 45 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(21.1900 mm, 50.7500 mm): Line on F.Silkscreen
+    @(21.4750 mm, 51.5150 mm): Reference 'J13'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(21.4750 mm, 51.5150 mm): Reference 'J13'
+    @(21.1900 mm, 52.3500 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(21.4750 mm, 60.7350 mm): Reference 'J14'
+    @(21.1900 mm, 61.5700 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(21.4750 mm, 69.9550 mm): Reference 'J15'
+    @(21.1900 mm, 70.7900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(21.4750 mm, 69.9550 mm): Reference 'J15'
+    @(21.1900 mm, 69.1900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(39.0250 mm, 98.7750 mm): Reference 'J21'
+    @(38.2000 mm, 98.4900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(50.8650 mm, 98.7750 mm): Reference 'J31'
+    @(50.1000 mm, 98.4900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(61.5950 mm, 98.7750 mm): Reference 'J32'
+    @(59.5300 mm, 98.4900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(61.5950 mm, 98.7750 mm): Reference 'J32'
+    @(61.1300 mm, 98.4900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(61.5950 mm, 98.7750 mm): Reference 'J32'
+    @(62.0700 mm, 97.8900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(61.5950 mm, 98.7750 mm): Reference 'J32'
+    @(62.0700 mm, 98.4900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(55.8000 mm, 83.8000 mm): Reference 'Q32'
+    @(-1.1625 mm, -1.5100 mm): Polygon on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(46.0000 mm, 87.4000 mm): Reference 'U11'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(21.4750 mm, 51.5150 mm): Reference 'J13'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(39.0250 mm, 98.7750 mm): Reference 'J21'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(37.8750 mm, 40.5550 mm): Reference 'Q6'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(47.1250 mm, 42.4750 mm): Reference 'L1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(44.8250 mm, 67.3750 mm): Reference 'L2'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(46.7950 mm, 50.3250 mm): Reference 'U4'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(69.6750 mm, 53.7550 mm): Reference 'Q7'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(21.4750 mm, 60.7350 mm): Reference 'J14'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(50.8650 mm, 98.7750 mm): Reference 'J31'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(21.4750 mm, 69.9550 mm): Reference 'J15'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(44.7750 mm, 27.2250 mm): Reference 'SW1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; Severity: warning
+    @(61.5950 mm, 98.7750 mm): Reference 'J32'
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(124.7050 mm, 95.3450 mm): Footprint J120
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(124.7050 mm, 44.3050 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(124.7050 mm, 82.5850 mm): Footprint J110
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(124.7050 mm, 57.0650 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'.
+    Local override; Severity: warning
+    @(62.2000 mm, 27.0000 mm): Footprint U2
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(124.7050 mm, 69.8250 mm): Footprint J6
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 101.4000 mm): Arc on Edge.Cuts
+    @(89.2550 mm, 100.7000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 105.2000 mm): Arc on Edge.Cuts
+    @(86.0200 mm, 105.9000 mm): Arc on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 91.7000 mm): Arc on Edge.Cuts
+    @(82.7450 mm, 92.3700 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 85.3000 mm): Arc on Edge.Cuts
+    @(85.9800 mm, 84.6300 mm): Arc on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(88.5000 mm, 45.8000 mm): Arc on Edge.Cuts
+    @(76.3500 mm, 46.5000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(88.5000 mm, 34.2000 mm): Arc on Edge.Cuts
+    @(105.7500 mm, 33.4000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(20.0000 mm, 20.0000 mm): Line on Edge.Cuts
+    @(37.5500 mm, 21.6400 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(20.0000 mm, 20.0000 mm): Line on Edge.Cuts
+    @(28.1500 mm, 21.6400 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(20.0000 mm, 20.0000 mm): Line on Edge.Cuts
+    @(53.0000 mm, 14.1000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(20.0000 mm, 20.0000 mm): Line on Edge.Cuts
+    @(71.4000 mm, 14.1000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 75.7000 mm): Arc on Edge.Cuts
+    @(82.7450 mm, 76.3700 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 69.3000 mm): Arc on Edge.Cuts
+    @(85.9800 mm, 68.6300 mm): Arc on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 59.4000 mm): Arc on Edge.Cuts
+    @(82.7450 mm, 60.0700 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(86.0000 mm, 53.0000 mm): Arc on Edge.Cuts
+    @(85.9800 mm, 52.3300 mm): Arc on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

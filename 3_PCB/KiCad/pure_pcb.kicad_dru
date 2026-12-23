@@ -1,0 +1,82 @@
+(version 1)
+(rule "Сеть 220 В между собой: 2,5 мм"
+  (constraint clearance (min 2.5mm))
+  (condition "A.NetClass == 'Set220' && B.NetClass == 'Set220'"))
+(rule "HM2R и HTR_G: 2,0 мм"
+  (constraint clearance (min 2.0mm))
+  (condition "(A.NetName == 'Net-(R13-Pad1)' && B.NetName == 'HTR_G') || (A.NetName == 'HTR_G' && B.NetName == 'Net-(R13-Pad1)')"))
+(rule "HM2R и HTR_MT2: 1,5 мм"
+  (constraint clearance (min 1.5mm))
+  (condition "(A.NetName == 'Net-(R13-Pad1)' && B.NetName == 'HTR_MT2') || (A.NetName == 'HTR_MT2' && B.NetName == 'Net-(R13-Pad1)')"))
+(rule "HTR_G и HTR_MT2: 2,4 мм"
+  (constraint clearance (min 2.4mm))
+  (condition "(A.NetName == 'HTR_G' && B.NetName == 'HTR_MT2') || (A.NetName == 'HTR_MT2' && B.NetName == 'HTR_G')"))
+(rule "L_F и ZC_L1: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'Net-(F2-Pad2)' && B.NetName == 'Net-(R4-Pad2)') || (A.NetName == 'Net-(R4-Pad2)' && B.NetName == 'Net-(F2-Pad2)')"))
+(rule "N и V1_G: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'N' && B.NetName == 'Net-(T1-G)') || (A.NetName == 'Net-(T1-G)' && B.NetName == 'N')"))
+(rule "N и V1_MT2: 2,0 мм"
+  (constraint clearance (min 2.0mm))
+  (condition "(A.NetName == 'N' && B.NetName == 'V1_MT2') || (A.NetName == 'V1_MT2' && B.NetName == 'N')"))
+(rule "N и V2_G: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'N' && B.NetName == 'Net-(T2-G)') || (A.NetName == 'Net-(T2-G)' && B.NetName == 'N')"))
+(rule "N и V2_MT2: 2,0 мм"
+  (constraint clearance (min 2.0mm))
+  (condition "(A.NetName == 'N' && B.NetName == 'V2_MT2') || (A.NetName == 'V2_MT2' && B.NetName == 'N')"))
+(rule "N и ZC_N1: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'N' && B.NetName == 'Net-(R6-Pad2)') || (A.NetName == 'Net-(R6-Pad2)' && B.NetName == 'N')"))
+(rule "V1_G и V1_MR: 2,0 мм"
+  (constraint clearance (min 2.0mm))
+  (condition "(A.NetName == 'Net-(T1-G)' && B.NetName == 'Net-(R410-Pad1)') || (A.NetName == 'Net-(R410-Pad1)' && B.NetName == 'Net-(T1-G)')"))
+(rule "V1_G и V1_MT2: 2,0 мм"
+  (constraint clearance (min 2.0mm))
+  (condition "(A.NetName == 'Net-(T1-G)' && B.NetName == 'V1_MT2') || (A.NetName == 'V1_MT2' && B.NetName == 'Net-(T1-G)')"))
+(rule "V1_MR и V1_MT2: 1,5 мм"
+  (constraint clearance (min 1.5mm))
+  (condition "(A.NetName == 'Net-(R410-Pad1)' && B.NetName == 'V1_MT2') || (A.NetName == 'V1_MT2' && B.NetName == 'Net-(R410-Pad1)')"))
+(rule "V1_MT2 и V1_SN: 1,5 мм"
+  (constraint clearance (min 1.5mm))
+  (condition "(A.NetName == 'V1_MT2' && B.NetName == 'Net-(C210-Pad1)') || (A.NetName == 'Net-(C210-Pad1)' && B.NetName == 'V1_MT2')"))
+(rule "V2_G и V2_MR: 2,0 мм"
+  (constraint clearance (min 2.0mm))
+  (condition "(A.NetName == 'Net-(T2-G)' && B.NetName == 'Net-(R420-Pad1)') || (A.NetName == 'Net-(R420-Pad1)' && B.NetName == 'Net-(T2-G)')"))
+(rule "V2_G и V2_MT2: 2,0 мм"
+  (constraint clearance (min 2.0mm))
+  (condition "(A.NetName == 'Net-(T2-G)' && B.NetName == 'V2_MT2') || (A.NetName == 'V2_MT2' && B.NetName == 'Net-(T2-G)')"))
+(rule "V2_MR и V2_MT2: 1,5 мм"
+  (constraint clearance (min 1.5mm))
+  (condition "(A.NetName == 'Net-(R420-Pad1)' && B.NetName == 'V2_MT2') || (A.NetName == 'V2_MT2' && B.NetName == 'Net-(R420-Pad1)')"))
+(rule "V2_MT2 и V2_SN: 1,5 мм"
+  (constraint clearance (min 1.5mm))
+  (condition "(A.NetName == 'V2_MT2' && B.NetName == 'Net-(C220-Pad1)') || (A.NetName == 'Net-(C220-Pad1)' && B.NetName == 'V2_MT2')"))
+(rule "ZC_A и ZC_B: 0,8 мм"
+  (constraint clearance (min 0.8mm))
+  (condition "(A.NetName == 'Net-(R5-Pad2)' && B.NetName == 'Net-(R7-Pad2)') || (A.NetName == 'Net-(R7-Pad2)' && B.NetName == 'Net-(R5-Pad2)')"))
+(rule "ZC_A и ZC_L1: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'Net-(R5-Pad2)' && B.NetName == 'Net-(R4-Pad2)') || (A.NetName == 'Net-(R4-Pad2)' && B.NetName == 'Net-(R5-Pad2)')"))
+(rule "ZC_A и ZC_N1: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'Net-(R5-Pad2)' && B.NetName == 'Net-(R6-Pad2)') || (A.NetName == 'Net-(R6-Pad2)' && B.NetName == 'Net-(R5-Pad2)')"))
+(rule "ZC_B и ZC_L1: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'Net-(R7-Pad2)' && B.NetName == 'Net-(R4-Pad2)') || (A.NetName == 'Net-(R4-Pad2)' && B.NetName == 'Net-(R7-Pad2)')"))
+(rule "ZC_B и ZC_N1: 1,2 мм"
+  (constraint clearance (min 1.2mm))
+  (condition "(A.NetName == 'Net-(R7-Pad2)' && B.NetName == 'Net-(R6-Pad2)') || (A.NetName == 'Net-(R6-Pad2)' && B.NetName == 'Net-(R7-Pad2)')"))
+(rule "U6, пустой вывод 5"
+  (constraint clearance (min 0.79mm))
+  (condition "A.NetName == 'unconnected-(U6-NC-Pad5)' && B.NetClass == 'Set220'"))
+(rule "U21, пустой вывод 5"
+  (constraint clearance (min 0.79mm))
+  (condition "A.NetName == 'unconnected-(U21-NC-Pad5)' && B.NetClass == 'Set220'"))
+(rule "U22, пустой вывод 5"
+  (constraint clearance (min 0.79mm))
+  (condition "A.NetName == 'unconnected-(U22-NC-Pad5)' && B.NetClass == 'Set220'"))
+(rule "Сеть 220 В от низкого напряжения: 8 мм"
+  (constraint clearance (min 8mm))
+  (condition "A.NetClass == 'Set220' && B.NetClass != 'Set220'"))
